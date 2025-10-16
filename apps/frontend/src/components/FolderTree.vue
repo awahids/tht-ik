@@ -236,37 +236,37 @@ watch(filteredTree, (value) => {
   min-height: 0;
 }
 
-.tree-search {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 8px 12px;
-  border-radius: 12px;
-  background-color: rgba(var(--v-theme-surface), 0.6);
-  border: 1px solid rgba(var(--v-theme-on-surface), 0.08);
-}
+ .tree-search {
+   display: flex;
+   align-items: center;
+   gap: 8px;
+   padding: 8px 12px;
+   border-radius: 12px;
+   background-color: rgba(var(--v-theme-surface), 0.6);
+   border: 1px solid rgba(var(--v-theme-on-surface), 0.08);
+ }
 
-.tree-search-icon {
-  color: rgba(var(--v-theme-on-surface), 0.5);
-}
+ .tree-search-icon {
+   color: rgba(var(--v-theme-on-surface), 0.5);
+ }
 
-.tree-search-input {
-  flex: 1;
-  border: none;
-  background: transparent;
-  color: inherit;
-  font: inherit;
-  padding: 4px 0;
-  outline: none;
-}
+ .tree-search-input {
+   flex: 1;
+   border: none;
+   background: transparent;
+   color: inherit;
+   font: inherit;
+   padding: 4px 0;
+   outline: none;
+ }
 
-.tree-search-input::placeholder {
-  color: rgba(var(--v-theme-on-surface), 0.5);
-}
+ .tree-search-input::placeholder {
+   color: rgba(var(--v-theme-on-surface), 0.5);
+ }
 
-.tree-search-clear {
-  margin-inline-start: -4px;
-}
+ .tree-search-clear {
+   margin-inline-start: -4px;
+ }
 
 .tree-list {
   flex: 1;

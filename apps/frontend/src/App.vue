@@ -57,7 +57,12 @@ const handleToggle = (id: string) => {
             <v-card class="pane-card h-100" variant="outlined">
               <v-card-title class="d-flex align-center justify-space-between">
                 <span class="text-subtitle-1 font-weight-medium">Folder Tree</span>
-                <v-btn size="small" variant="text" icon="mdi-refresh" @click="loadTree" />
+                <div class="d-flex align-center" style="gap: 8px">
+                  <v-chip size="x-small" variant="tonal" color="primary" class="text-caption">
+                    {{ tree.length }} root
+                  </v-chip>
+                  <v-btn size="small" variant="text" icon="mdi-refresh" @click="loadTree" />
+                </div>
               </v-card-title>
               <v-card-subtitle class="text-medium-emphasis">Pilih folder untuk melihat isinya</v-card-subtitle>
               <v-divider />
