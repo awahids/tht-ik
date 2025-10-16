@@ -1,0 +1,35 @@
+generator client {
+  provider      = "prisma-client-js"
+  binaryTargets = ["native"]
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model FoldersM {
+  id        String    @id @default(uuid())
+  name      String
+  parentId  String?
+  parent    FoldersM?  @relation("FolderHierarchy", fields: [parentId], references: [id], onDelete: Cascade)
+  children  FoldersM[] @relation("FolderHierarchy")
+  files     FilesM[]
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+
+  @@index([parentId])
+  @@unique([name, parentId])
+}
+
+model FilesM {
+  id        String   @id @default(uuid())
+  name      String
+  folderId  String
+  folder    FoldersM @relation(fields: [folderId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([folderId])
+  @@unique([name, folderId])
+}

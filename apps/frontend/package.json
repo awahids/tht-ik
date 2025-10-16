@@ -1,0 +1,22 @@
+{
+  "name": "@infokes/frontend",
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "bunx vite --host",
+    "build": "bunx vite build",
+    "preview": "bunx vite preview"
+  },
+  "dependencies": {
+    "@infokes/types": "workspace:*",
+    "@mdi/font": "^7.4.47",
+    "sass": "^1.93.2",
+    "vite-plugin-vuetify": "^2.1.2",
+    "vue": "^3.4.21",
+    "vuetify": "^3.10.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.2",
+    "vite": "^5.2.0"
+  }
+}
